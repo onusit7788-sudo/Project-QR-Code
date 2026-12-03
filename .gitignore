@@ -1,6 +1,8 @@
-.env
-.env.*
-!.env.example
 node_modules/
 .next/
-typescript-version.zip
+.env
+.env.local
+*.db
+*.db-journal
+prisma/migrations/*.db
+.DS_Store
